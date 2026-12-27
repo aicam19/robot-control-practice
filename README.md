@@ -4,6 +4,19 @@
 
 ## 다운로드
 
+### 1주차
+
+| 수업 | 자료 | 파일 |
+|---|---|---|
+| 수업 3 | 슬라이드 | [1주차-수업3-1슬라이드-Python개발환경_코드5단계.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-Python%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD_%EC%BD%94%EB%93%9C5%EB%8B%A8%EA%B3%84.pdf) |
+| 수업 3 | 기록지 | [1주차-수업3-2기록지-Python개발환경_코드5단계.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-2%EA%B8%B0%EB%A1%9D%EC%A7%80-Python%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD_%EC%BD%94%EB%93%9C5%EB%8B%A8%EA%B3%84.pdf) |
+| 수업 4 | 슬라이드 | [1주차-수업4-1슬라이드-조건_반복_센서제어.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%854-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%A1%B0%EA%B1%B4_%EB%B0%98%EB%B3%B5_%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4.pdf) |
+| 수업 4 | 기록지 | [1주차-수업4-2기록지-조건_반복_센서제어.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%854-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EC%A1%B0%EA%B1%B4_%EB%B0%98%EB%B3%B5_%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4.pdf) |
+| 수업 5 | 슬라이드 | [1주차-수업5-1슬라이드-모터_IMU_조이스틱_레고.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%855-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EB%AA%A8%ED%84%B0_IMU_%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1_%EB%A0%88%EA%B3%A0.pdf) |
+| 수업 5 | 기록지 | [1주차-수업5-2기록지-모터_IMU_조이스틱_레고.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%855-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EB%AA%A8%ED%84%B0_IMU_%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1_%EB%A0%88%EA%B3%A0.pdf) |
+| 수업 6 | 슬라이드 | [1주차-수업6-1슬라이드-조별미니과제.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%856-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%A1%B0%EB%B3%84%EB%AF%B8%EB%8B%88%EA%B3%BC%EC%A0%9C.pdf) |
+| 수업 6 | 기록지 | [1주차-수업6-2기록지-조별미니과제.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%856-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EC%A1%B0%EB%B3%84%EB%AF%B8%EB%8B%88%EA%B3%BC%EC%A0%9C.pdf) |
+
 ### 2주차 — 강의와 조별 프로젝트
 
 | 일차 | 자료 | 파일 |
@@ -35,18 +48,7 @@
 | 3일차 | [value_receiver.py](week2/lesson3_files/value_receiver.py) |
 | 3일차 | [value_sender.py](week2/lesson3_files/value_sender.py) |
 
-### 1주차
-
-| 수업 | 자료 | 파일 |
-|---|---|---|
-| 수업 3 | 슬라이드 | [1주차-수업3-1슬라이드-Python개발환경_코드5단계.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-Python%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD_%EC%BD%94%EB%93%9C5%EB%8B%A8%EA%B3%84.pdf) |
-| 수업 3 | 기록지 | [1주차-수업3-2기록지-Python개발환경_코드5단계.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-2%EA%B8%B0%EB%A1%9D%EC%A7%80-Python%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD_%EC%BD%94%EB%93%9C5%EB%8B%A8%EA%B3%84.pdf) |
-| 수업 4 | 슬라이드 | [1주차-수업4-1슬라이드-조건_반복_센서제어.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%854-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%A1%B0%EA%B1%B4_%EB%B0%98%EB%B3%B5_%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4.pdf) |
-| 수업 4 | 기록지 | [1주차-수업4-2기록지-조건_반복_센서제어.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%854-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EC%A1%B0%EA%B1%B4_%EB%B0%98%EB%B3%B5_%EC%84%BC%EC%84%9C%EC%A0%9C%EC%96%B4.pdf) |
-| 수업 5 | 슬라이드 | [1주차-수업5-1슬라이드-모터_IMU_조이스틱_레고.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%855-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EB%AA%A8%ED%84%B0_IMU_%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1_%EB%A0%88%EA%B3%A0.pdf) |
-| 수업 5 | 기록지 | [1주차-수업5-2기록지-모터_IMU_조이스틱_레고.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%855-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EB%AA%A8%ED%84%B0_IMU_%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1_%EB%A0%88%EA%B3%A0.pdf) |
-| 수업 6 | 슬라이드 | [1주차-수업6-1슬라이드-조별미니과제.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%856-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%A1%B0%EB%B3%84%EB%AF%B8%EB%8B%88%EA%B3%BC%EC%A0%9C.pdf) |
-| 수업 6 | 기록지 | [1주차-수업6-2기록지-조별미니과제.pdf](week1/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%856-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EC%A1%B0%EB%B3%84%EB%AF%B8%EB%8B%88%EA%B3%BC%EC%A0%9C.pdf) |
+### 받는 방법
 
 1. 위 표에서 파일 이름을 누릅니다.
 2. 파일 화면 오른쪽 위의 내려받기 단추(아래 화살표)를 누릅니다.
