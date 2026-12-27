@@ -1,0 +1,19 @@
+# 공유기 확인 · 처음 IP 찾기 명령 모음 — 2주차 수업 2
+# 노트북의 PowerShell 에 한 줄씩 붙여 넣습니다. 실습용 공유기 또는 우리 조 핫스팟에서만 씁니다.
+
+#@ R1 공유기 주소 보기 — Wi-Fi 부분의 「기본 게이트웨이」
+ipconfig
+
+#@ R2 주소 앞자리 넣기 — 실습용 공유기는 192.168.50 (핫스팟은 R1 에서 본 앞 세 자리 · 창을 새로 열면 다시)
+$n = "192.168.50"
+
+#@ R3 끝자리 131 ~ 139 가 비어 있는지 보기 — R2 뒤에
+131..139 | ForEach-Object { $r = (New-Object Net.NetworkInformation.Ping).Send("$n.$_", 500).Status; "$n.$_  $r" }
+arp -a | Select-String "\.13[1-9]\s"
+
+#@ R4 연결된 라즈베리파이 찾기 — R2 뒤에
+1..254 | ForEach-Object { (New-Object Net.NetworkInformation.Ping).SendPingAsync("$n.$_", 500) } | Out-Null
+arp -a | Select-String "dc-a6-32|e4-5f-01|d8-3a-dd|2c-cf-67|88-a2-9e"
+
+#@ R5 여러 대가 연결된 상태에서 끊김 보기 — R2 뒤에 · 공유기 끝자리가 1 이 아니면 바꾸기
+ping -n 20 "$n.1"

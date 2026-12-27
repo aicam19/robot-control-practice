@@ -1,0 +1,34 @@
+# 터틀봇 이름 · IP 명령 모음 — 2주차 수업 2
+# 터틀봇에 접속한 창에 한 줄씩 붙여 넣습니다. 01 은 우리 조 번호로 바꿉니다 (1조 01 … 9조 09).
+
+#@ N1 카드를 복사한 조만 — 고유 번호 새로 만들기
+sudo rm -f /etc/machine-id /var/lib/dbus/machine-id
+sudo systemd-machine-id-setup
+sudo ln -s /etc/machine-id /var/lib/dbus/machine-id
+
+#@ N2 이름 정하기 — 모든 조 (끝나면 다시 켜짐)
+sudo apt update
+sudo apt install -y avahi-daemon
+echo 'preserve_hostname: true' | sudo tee /etc/cloud/cloud.cfg.d/99-hostname.cfg
+echo '127.0.1.1 tb3-01' | sudo tee -a /etc/hosts
+sudo hostnamectl set-hostname tb3-01
+sudo reboot
+
+#@ N3 공유기에 등록할 MAC 주소 보기 — link/ether 뒤의 값
+ip link show wlan0
+
+#@ N4 IP 직접 지정 준비 — 지금 값 보기 · 원본 백업
+ip -4 addr show wlan0
+ip route | grep default
+echo 'network: {config: disabled}' | sudo tee /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg
+sudo cp /etc/netplan/50-cloud-init.yaml ~/netplan-backup.yaml
+sudo nano /etc/netplan/50-cloud-init.yaml
+
+#@ N5 IP 직접 지정 적용 — 첫 줄에 오류가 없을 때만 둘째 줄
+sudo netplan generate
+sudo netplan apply
+
+#@ N6 자동 할당으로 되돌리기 — 핫스팟으로 옮기기 전에
+sudo cp ~/netplan-backup.yaml /etc/netplan/50-cloud-init.yaml
+sudo netplan generate
+sudo netplan apply

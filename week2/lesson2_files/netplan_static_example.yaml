@@ -1,0 +1,15 @@
+# IP 직접 지정 예시 (1조) — 값은 N4 에서 본 것으로 바꿉니다. 들여쓰기는 공백만 씁니다.
+network:
+  version: 2
+  wifis:
+    wlan0:
+      dhcp4: false
+      addresses: [192.168.50.131/24]   # 조별 번호표의 IP
+      routes:
+        - to: default
+          via: 192.168.50.1            # default via 뒤의 공유기 주소
+      nameservers:
+        addresses: [8.8.8.8, 1.1.1.1]
+      access-points:                   # 원래 있던 내용 그대로
+        "WiFi이름":
+          password: "WiFi비밀번호"

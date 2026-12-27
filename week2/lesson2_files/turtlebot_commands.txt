@@ -1,0 +1,84 @@
+# 터틀봇 명령 모음 — 2주차 수업 2
+# 터틀봇에 접속한 창에 한 줄씩 붙여 넣습니다. 앞줄이 끝난 뒤 다음 줄로 갑니다.
+# 여러 줄을 한꺼번에 넣으면 비밀번호를 묻는 곳에 다음 줄이 들어갈 수 있습니다.
+# 장비: 터틀봇3 버거 + 라즈베리파이 4 (4GB)
+# 기준: Ubuntu Server 22.04 + ROS 2 Humble
+
+#@ T1 업데이트 — 끝나면 다시 켜짐
+sudo apt update
+sudo apt upgrade -y
+sudo reboot
+
+#@ T2 ROS 2 저장소 등록
+sudo apt install -y software-properties-common curl locales
+sudo add-apt-repository -y universe
+sudo locale-gen en_US en_US.UTF-8
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export ROS_APT_SOURCE_VERSION=$(curl -fsSL -o /dev/null -w '%{url_effective}' https://github.com/ros-infrastructure/ros-apt-source/releases/latest | awk -F/ '{print $NF}')
+curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.jammy_all.deb"
+sudo dpkg -i /tmp/ros2-apt-source.deb
+
+#@ T3 ROS 2 설치
+sudo apt update
+sudo apt install -y ros-humble-ros-base
+sudo apt install -y python3-argcomplete python3-colcon-common-extensions libboost-system-dev build-essential libudev-dev git
+sudo apt install -y ros-humble-hls-lfcd-lds-driver ros-humble-turtlebot3-msgs ros-humble-dynamixel-sdk ros-humble-xacro
+echo 'source /opt/ros/humble/setup.bash' >> ~/.bashrc
+source ~/.bashrc
+
+#@ T4 건너뜀 — 빌드가 메모리 부족으로 멈출 때만
+sudo fallocate -l 2G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+
+#@ T5 터틀봇 패키지 빌드 — 1시간 넘게 걸릴 수 있음
+mkdir -p ~/turtlebot3_ws/src
+cd ~/turtlebot3_ws/src
+git clone -b humble https://github.com/ROBOTIS-GIT/turtlebot3.git
+git clone -b humble https://github.com/ROBOTIS-GIT/ld08_driver.git
+git clone -b humble https://github.com/ROBOTIS-GIT/coin_d4_driver
+rm -r turtlebot3/turtlebot3_cartographer turtlebot3/turtlebot3_navigation2
+cd ~/turtlebot3_ws
+source /opt/ros/humble/setup.bash
+colcon build --symlink-install --parallel-workers 1
+echo 'source ~/turtlebot3_ws/install/setup.bash' >> ~/.bashrc
+source ~/.bashrc
+
+#@ T6 USB 권한
+sudo cp $(ros2 pkg prefix turtlebot3_bringup)/share/turtlebot3_bringup/script/99-turtlebot3-cdc.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+
+#@ T7 우리 조 설정 — 번호를 바꾸고 라이다는 조가 찾은 값으로
+echo 'export ROS_DOMAIN_ID=31' >> ~/.bashrc
+echo 'export TURTLEBOT3_MODEL=burger' >> ~/.bashrc
+echo 'export LDS_MODEL=조가_정한_값' >> ~/.bashrc
+source ~/.bashrc
+
+#@ T8 OpenCR 펌웨어 — 버거용
+sudo dpkg --add-architecture armhf
+sudo apt update
+sudo apt install -y libc6:armhf
+export OPENCR_PORT=/dev/ttyACM0
+export OPENCR_MODEL=burger
+cd ~
+wget https://github.com/ROBOTIS-GIT/OpenCR-Binaries/raw/master/turtlebot3/ROS2/latest/opencr_update.tar.bz2
+tar -xvf opencr_update.tar.bz2
+cd opencr_update
+./update.sh $OPENCR_PORT $OPENCR_MODEL.opencr
+
+#@ T9 실행 — 창 1
+ros2 launch turtlebot3_bringup robot.launch.py
+
+#@ T9-1 라이다 확인 — 창 2 · 거리 값(ranges)이 나오면 정상
+ros2 topic list
+ros2 topic echo /scan --once
+
+#@ T10 원격 조종 — 창 2
+ros2 run turtlebot3_teleop teleop_keyboard
+
+#@ T11 끄기
+sudo poweroff
