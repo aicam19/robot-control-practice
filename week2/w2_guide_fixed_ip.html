@@ -25,6 +25,13 @@ tr.me td{background:#fff3c4;font-weight:bold}.warn{border-left-color:#a33;backgr
 <div class="set"><label>우리 조 <select id="grp"><option value="?">고르기</option><option value="1">1조</option><option value="2">2조</option><option value="3">3조</option><option value="4">4조</option><option value="5">5조</option><option value="6">6조</option><option value="7">7조</option><option value="8">8조</option><option value="9">9조</option></select></label>
 <label>터틀봇의 지금 IP <input id="cur" placeholder="예: 192.168.60.20" autocomplete="off"></label>
 <label>Jetson 사용자 이름 <input id="usr" placeholder="첫 부팅 때 정한 이름" autocomplete="off"></label><br><b>먼저 우리 조를 고릅니다.</b> 아래의 주소와 명령이 우리 조 값으로 바뀌고 복사 단추가 켜집니다.</div>
+<h2>조별 주소표</h2>
+<div class="tw"><table><tr><th style="width:10%">조</th><th style="width:20%">터틀봇 이름</th><th style="width:25%">터틀봇 IP</th><th style="width:25%">Jetson IP</th><th style="width:20%">ROS_DOMAIN_ID</th></tr><tr data-n=1><td>1조</td><td><code>tb3-01</code></td><td><code>192.168.60.131</code></td><td><code>192.168.60.141</code></td><td><code>31</code></td></tr><tr data-n=2><td>2조</td><td><code>tb3-02</code></td><td><code>192.168.60.132</code></td><td><code>192.168.60.142</code></td><td><code>32</code></td></tr><tr data-n=3><td>3조</td><td><code>tb3-03</code></td><td><code>192.168.60.133</code></td><td><code>192.168.60.143</code></td><td><code>33</code></td></tr><tr data-n=4><td>4조</td><td><code>tb3-04</code></td><td><code>192.168.60.134</code></td><td><code>192.168.60.144</code></td><td><code>34</code></td></tr><tr data-n=5><td>5조</td><td><code>tb3-05</code></td><td><code>192.168.60.135</code></td><td><code>192.168.60.145</code></td><td><code>35</code></td></tr><tr data-n=6><td>6조</td><td><code>tb3-06</code></td><td><code>192.168.60.136</code></td><td><code>192.168.60.146</code></td><td><code>36</code></td></tr><tr data-n=7><td>7조</td><td><code>tb3-07</code></td><td><code>192.168.60.137</code></td><td><code>192.168.60.147</code></td><td><code>37</code></td></tr><tr data-n=8><td>8조</td><td><code>tb3-08</code></td><td><code>192.168.60.138</code></td><td><code>192.168.60.148</code></td><td><code>38</code></td></tr><tr data-n=9><td>9조</td><td><code>tb3-09</code></td><td><code>192.168.60.139</code></td><td><code>192.168.60.149</code></td><td><code>39</code></td></tr></table></div>
+<p>모든 조가 같은 값: Wi-Fi <code style="white-space:nowrap">und_iptime5G</code> · 공유기(게이트웨이) <code style="white-space:nowrap">192.168.60.1</code> · 노트북은 <code style="white-space:nowrap">192.168.60.20</code> ~ <code style="white-space:nowrap">192.168.60.130</code> 가운데 자동으로 받음</p>
+<p><code style="white-space:nowrap">ROS_DOMAIN_ID</code> 는 ROS 2 를 쓸 때 넣는 조별 번호입니다. 터틀봇과 Jetson 을 함께 쓰는 조는 두 장비에 같은 번호를 넣습니다. IP 설정에는 쓰지 않습니다.</p>
+<div class="note warn"><b>조 번호를 두 사람이 함께 확인합니다.</b> 다른 조의 번호를 넣으면 두 조 모두 접속이 끊길 수 있습니다.</div>
+
+<h2>연결 구성과 주소 규칙</h2>
 <figure><svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340" role="img" aria-label="실습용 공유기에 터틀봇, Jetson, 노트북이 Wi-Fi 로 연결된 구성">
 <rect x="0" y="0" width="820" height="340" fill="#ffffff"/>
 <rect x="40" y="24" width="220" height="70" rx="6" fill="#f2f2f2" stroke="#777777" stroke-width="1.5"/>
@@ -57,7 +64,6 @@ tr.me td{background:#fff3c4;font-weight:bold}.warn{border-left-color:#a33;backgr
 <text x="680" y="300" font-family="Malgun Gothic, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#222">공유기가 자동으로 줌</text>
 </svg>
 </figure>
-<h2>주소 정하기</h2>
 <p>끝 세 자리 가운데 앞 두 자리는 장비, 마지막 한 자리는 조 번호입니다.</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" role="img" aria-label="IP 주소의 끝 세 자리는 장비 번호 두 자리와 조 번호 한 자리">
 <rect x="0" y="0" width="820" height="200" fill="#ffffff"/>
@@ -78,8 +84,6 @@ tr.me td{background:#fff3c4;font-weight:bold}.warn{border-left-color:#a33;backgr
 <text x="655" y="168" font-family="Malgun Gothic, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#222">예: 8조</text>
 </svg>
 </figure>
-<div class="tw"><table><tr><th style="width:20%">조</th><th style="width:40%">터틀봇</th><th style="width:40%">Jetson</th></tr><tr data-n=1><td>1조</td><td><code>192.168.60.131</code></td><td><code>192.168.60.141</code></td></tr><tr data-n=2><td>2조</td><td><code>192.168.60.132</code></td><td><code>192.168.60.142</code></td></tr><tr data-n=3><td>3조</td><td><code>192.168.60.133</code></td><td><code>192.168.60.143</code></td></tr><tr data-n=4><td>4조</td><td><code>192.168.60.134</code></td><td><code>192.168.60.144</code></td></tr><tr data-n=5><td>5조</td><td><code>192.168.60.135</code></td><td><code>192.168.60.145</code></td></tr><tr data-n=6><td>6조</td><td><code>192.168.60.136</code></td><td><code>192.168.60.146</code></td></tr><tr data-n=7><td>7조</td><td><code>192.168.60.137</code></td><td><code>192.168.60.147</code></td></tr><tr data-n=8><td>8조</td><td><code>192.168.60.138</code></td><td><code>192.168.60.148</code></td></tr><tr data-n=9><td>9조</td><td><code>192.168.60.139</code></td><td><code>192.168.60.149</code></td></tr></table></div>
-<div class="note warn"><b>조 번호를 두 사람이 함께 확인합니다.</b> 다른 조의 번호를 넣으면 두 조 모두 접속이 끊길 수 있습니다.</div>
 
 <h2>시작 전 확인</h2>
 <ol><li>강사가 공유기의 자동 할당 범위를 <code style="white-space:nowrap">192.168.60.20</code> ~ <code style="white-space:nowrap">192.168.60.130</code> 으로 정했는지 확인합니다.</li>
