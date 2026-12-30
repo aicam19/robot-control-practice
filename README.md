@@ -27,6 +27,7 @@
 | 1일차 | 교재 | [2주차-수업1-3교재-GitHub사용안내.pdf](week2/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-3%EA%B5%90%EC%9E%AC-GitHub%EC%82%AC%EC%9A%A9%EC%95%88%EB%82%B4.pdf) |
 | 2일차 | 슬라이드 | [2주차-수업2-1슬라이드-개발환경_첫동작_GitHub_개정2.pdf](week2/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%852-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD_%EC%B2%AB%EB%8F%99%EC%9E%91_GitHub_%EA%B0%9C%EC%A0%952.pdf) |
 | 2일차 | 교재 | SD 카드 이름 설정과 SSH 접속 — [w2_guide_sd_card_ssh.html](week2/w2_guide_sd_card_ssh.html) |
+| 2일차 | 교재 | 조별 고정 IP 설정(터틀봇 · Jetson) — [w2_guide_fixed_ip.html](week2/w2_guide_fixed_ip.html) |
 | 2일차 | 교재 | [2주차-수업2-3교재-명령어모음.pdf](week2/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%852-3%EA%B5%90%EC%9E%AC-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%AA%A8%EC%9D%8C.pdf) |
 | 3일차 | 슬라이드 | [2주차-수업3-1슬라이드-제어구조_장비이론_기획발표.pdf](week2/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%A0%9C%EC%96%B4%EA%B5%AC%EC%A1%B0_%EC%9E%A5%EB%B9%84%EC%9D%B4%EB%A1%A0_%EA%B8%B0%ED%9A%8D%EB%B0%9C%ED%91%9C.pdf) |
 | 3일차 | 기록지 | [2주차-수업3-2기록지-제어설계.pdf](week2/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EC%A0%9C%EC%96%B4%EC%84%A4%EA%B3%84.pdf) |
@@ -75,3 +76,4 @@
 | 2026-12-28 | 2주차 1 ~ 3일차 자료와 실습 파일 추가 |
 | 2026-12-29 | 2일차 슬라이드 개정1(14쪽 버튼 시험 설명 추가) · SD 카드 이름 설정과 SSH 접속 안내 추가 |
 | 2026-12-29 | 2일차 슬라이드 개정2(9쪽 · 31쪽 공유기 자동 할당 범위를 20 ~ 130 으로 수정) |
+| 2026-12-30 | 조별 고정 IP 설정 안내(터틀봇 · Jetson) 추가 |
