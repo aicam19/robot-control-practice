@@ -63,6 +63,8 @@
 | 2일차 | 슬라이드 | [3주차-수업2-1슬라이드-코드검증_멈춤_주행_인식.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%852-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%BD%94%EB%93%9C%EA%B2%80%EC%A6%9D_%EB%A9%88%EC%B6%A4_%EC%A3%BC%ED%96%89_%EC%9D%B8%EC%8B%9D.pdf) |
 | 2일차 | 기록지 | [3주차-수업2-2기록지-코드검증.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%852-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EC%BD%94%EB%93%9C%EA%B2%80%EC%A6%9D.pdf) |
 | 2일차 | 교재 | [3주차-수업2-3교재-실습따라하기.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%852-3%EA%B5%90%EC%9E%AC-%EC%8B%A4%EC%8A%B5%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0.pdf) |
+| 3일차 | 슬라이드 | [3주차-수업3-1슬라이드-시험_합치기_중간발표.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%8B%9C%ED%97%98_%ED%95%A9%EC%B9%98%EA%B8%B0_%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C.pdf) |
+| 3일차 | 교재 | [3주차-수업3-3교재-실습따라하기.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%853-3%EA%B5%90%EC%9E%AC-%EC%8B%A4%EC%8A%B5%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0.pdf) |
 
 ### 3주차 — 실습 파일
 
@@ -82,6 +84,9 @@
 | 2일차 | 실습 1 · 2 · 4 · 5 예제 | [week3/lesson2_files/send_test.py](week3/lesson2_files/send_test.py) |
 | 2일차 | 실습 1 · 2 · 4 · 5 예제 | [week3/lesson2_files/test_judge.py](week3/lesson2_files/test_judge.py) |
 | 2일차 | 실습 1 · 2 · 4 · 5 예제 | [week3/lesson2_files/yolo_view.py](week3/lesson2_files/yolo_view.py) |
+| 3일차 | 실습 1 · 2 기록표 양식 | [week3/lesson3_files/test_record.md](week3/lesson3_files/test_record.md) |
+| 3일차 | 실습 3 README 양식 | [week3/lesson3_files/README_midterm.md](week3/lesson3_files/README_midterm.md) |
+| 3일차 | 실습 4 저장 명령 | [week3/lesson3_files/save_commands.txt](week3/lesson3_files/save_commands.txt) |
 
 ### 받는 방법
 
@@ -113,3 +118,4 @@
 | 2027-01-02 | 3주차 1일차 자료와 실습 파일 추가 |
 | 2027-01-02 | 3주차 2일차 자료와 실습 파일 추가 |
 | 2027-01-02 | 원격 접속 교재 ①②③ 개정1(코드 읽는 방법과 한 줄씩 설명 추가) · 원격 접속 예제 5개에 자세한 설명 주석 추가(동작은 같음) |
+| 2027-01-03 | 3주차 3일차 자료와 실습 파일 추가 |
