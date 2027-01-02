@@ -1,4 +1,4 @@
-# 로봇 제어 실습 과정 — 1 · 2주차 자료
+# 로봇 제어 실습 과정 — 1 · 2 · 3주차 자료
 
 수업에 참여하는 교육생과 강사가 내려받아 쓰는 자료입니다.
 
@@ -50,6 +50,29 @@
 | 3일차 | [value_receiver.py](week2/lesson3_files/value_receiver.py) |
 | 3일차 | [value_sender.py](week2/lesson3_files/value_sender.py) |
 
+### 3주차 — 강의와 조별 프로젝트
+
+| 일차 | 자료 | 파일 |
+|---|---|---|
+| 1일차 | 슬라이드 | [3주차-수업1-1슬라이드-자율주행_Jetson개발환경.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-1%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89_Jetson%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD.pdf) |
+| 1일차 | 기록지 | [3주차-수업1-2기록지-개발환경점검표.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-2%EA%B8%B0%EB%A1%9D%EC%A7%80-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD%EC%A0%90%EA%B2%80%ED%91%9C.pdf) |
+| 1일차 | 교재 | [3주차-수업1-3교재-원격접속1_라즈베리파이.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-3%EA%B5%90%EC%9E%AC-%EC%9B%90%EA%B2%A9%EC%A0%91%EC%86%8D1_%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4.pdf) |
+| 1일차 | 교재 | [3주차-수업1-3교재-원격접속2_Jetson.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-3%EA%B5%90%EC%9E%AC-%EC%9B%90%EA%B2%A9%EC%A0%91%EC%86%8D2_Jetson.pdf) |
+| 1일차 | 교재 | [3주차-수업1-3교재-원격접속3_두장비오가기.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-3%EA%B5%90%EC%9E%AC-%EC%9B%90%EA%B2%A9%EC%A0%91%EC%86%8D3_%EB%91%90%EC%9E%A5%EB%B9%84%EC%98%A4%EA%B0%80%EA%B8%B0.pdf) |
+| 1일차 | 교재 | [3주차-수업1-3교재-중간발표안내.pdf](week3/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%97%851-3%EA%B5%90%EC%9E%AC-%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C%EC%95%88%EB%82%B4.pdf) |
+
+### 3주차 — 실습 파일
+
+| 일차 | 쓰는 곳 | 파일 위치 |
+|---|---|---|
+| 1일차 | Jetson 설치 · 지도 작성 명령 | [week3/lesson1_files/jetson_commands.txt](week3/lesson1_files/jetson_commands.txt) |
+| 1일차 | Jetson 설치 · 지도 작성 명령 | [week3/lesson1_files/jetson_setup_commands.txt](week3/lesson1_files/jetson_setup_commands.txt) |
+| 1일차 | 원격 접속 예제 | [week3/remote_files/answer_pi.py](week3/remote_files/answer_pi.py) |
+| 1일차 | 원격 접속 예제 | [week3/remote_files/ask_jetson.py](week3/remote_files/ask_jetson.py) |
+| 1일차 | 원격 접속 예제 | [week3/remote_files/check_device.py](week3/remote_files/check_device.py) |
+| 1일차 | 원격 접속 예제 | [week3/remote_files/read_lidar.py](week3/remote_files/read_lidar.py) |
+| 1일차 | 원격 접속 예제 | [week3/remote_files/save_photo.py](week3/remote_files/save_photo.py) |
+
 ### 받는 방법
 
 1. 위 표에서 파일 이름을 누릅니다.
@@ -77,3 +100,4 @@
 | 2026-12-29 | 2일차 슬라이드 개정1(14쪽 버튼 시험 설명 추가) · SD 카드 이름 설정과 SSH 접속 안내 추가 |
 | 2026-12-29 | 2일차 슬라이드 개정2(9쪽 · 31쪽 공유기 자동 할당 범위를 20 ~ 130 으로 수정) |
 | 2026-12-30 | 조별 고정 IP 설정 안내(터틀봇 · Jetson) 추가 |
+| 2027-01-02 | 3주차 1일차 자료와 실습 파일 추가 |

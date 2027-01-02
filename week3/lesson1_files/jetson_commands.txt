@@ -1,0 +1,34 @@
+# 지도 작성 · 목적지 주행 명령 모음 — 3주차
+# GitHub 위치: week3/lesson1_files/jetson_commands.txt
+# 먼저 week3/lesson1_files/jetson_setup_commands.txt 의 S1 ~ S8(ROS 2 설치와 확인)까지 끝냅니다.
+# 터틀봇은 2주차 명령 모음(week2/lesson2_files/turtlebot_commands.txt) T1 ~ T10(원격 조종)까지 끝난 상태여야 합니다.
+
+#@ J1 지도 · 주행 패키지 설치
+sudo apt install -y ros-humble-cartographer-ros ros-humble-navigation2 ros-humble-nav2-bringup
+sudo apt install -y ros-humble-turtlebot3-cartographer ros-humble-turtlebot3-navigation2
+sudo apt install -y ros-humble-turtlebot3-teleop
+echo 'export TURTLEBOT3_MODEL=burger' >> ~/.bashrc
+source ~/.bashrc
+
+#@ J2 연결 확인 — 터틀봇에서 bringup 을 켠 뒤
+date
+ros2 topic list
+ros2 topic hz /scan
+
+#@ J3 지도 작성 — 창 1
+ros2 launch turtlebot3_cartographer cartographer.launch.py
+
+#@ J4 원격 조종 — 창 2
+ros2 run turtlebot3_teleop teleop_keyboard
+
+#@ J5 지도 저장 — 창 3 · 창 1 을 끄기 전에
+ros2 run nav2_map_server map_saver_cli -f ~/map
+ls ~/map.*
+
+# ---- 여기부터는 2일차에 멈춤 시험을 배운 뒤에 합니다 ----
+
+#@ J6 목적지 주행 — 창 1 과 창 2 를 끈 뒤
+ros2 launch turtlebot3_navigation2 navigation2.launch.py map:=$HOME/map.yaml
+
+#@ J7 속도 명령을 보내는 프로그램 수 확인 — 달리기 전에
+ros2 topic info /cmd_vel

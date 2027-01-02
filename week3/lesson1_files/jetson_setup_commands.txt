@@ -1,0 +1,52 @@
+# Jetson 개발환경 설치 명령 모음 — 3주차 수업 1 · 2교시
+# GitHub 위치: week3/lesson1_files/jetson_setup_commands.txt
+# Jetson(JetPack 6 · Ubuntu 22.04)의 터미널에 한 줄씩 넣습니다. 앞줄이 끝난 뒤 다음 줄로 갑니다.
+# sudo 가 있는 줄은 비밀번호를 물을 수 있습니다. 입력하는 동안 화면에는 아무것도 나오지 않습니다.
+
+#@ S1 준비 확인 — 22.04 · arm64 가 아니면 멈추고 강사에게 질문
+lsb_release -rs
+dpkg --print-architecture
+df -h /
+ping -c 3 github.com
+
+#@ S2 VS Code 설치 — 첫 줄은 코드를 넣을 폴더 만들기
+mkdir -p ~/project
+sudo apt update
+sudo apt install -y wget gpg curl software-properties-common
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --dearmor --yes -o /usr/share/keyrings/microsoft.gpg
+printf 'Types: deb\nURIs: https://packages.microsoft.com/repos/code\nSuites: stable\nComponents: main\nArchitectures: amd64,arm64\nSigned-By: /usr/share/keyrings/microsoft.gpg\n' | sudo tee /etc/apt/sources.list.d/vscode.sources
+sudo apt update
+sudo apt install -y code
+
+#@ S3 Python 도구 설치 — Python 자체는 이미 들어 있음
+python3 --version
+sudo apt install -y python3-pip python3-venv
+
+#@ S4 ROS 2 저장소 등록
+sudo add-apt-repository -y universe
+export ROS_APT_SOURCE_VERSION=$(curl -fsSL -o /dev/null -w '%{url_effective}' https://github.com/ros-infrastructure/ros-apt-source/releases/latest | awk -F/ '{print $NF}')
+echo $ROS_APT_SOURCE_VERSION
+curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.jammy_all.deb"
+sudo dpkg -i /tmp/ros2-apt-source.deb
+
+#@ S5 ROS 2 Humble 설치 — 내려받는 양이 많음
+sudo apt update
+sudo apt install -y ros-humble-desktop
+
+#@ S6 ROS 2 설정 — 31 을 조 번호로 바꿈(1조 31 ~ 9조 39 · 터틀봇과 똑같이)
+echo 'source /opt/ros/humble/setup.bash' >> ~/.bashrc
+echo 'export ROS_DOMAIN_ID=31' >> ~/.bashrc
+source ~/.bashrc
+echo $ROS_DISTRO $ROS_DOMAIN_ID
+
+#@ S7 보내는 예제 — 창 1
+ros2 run demo_nodes_cpp talker
+
+#@ S8 받는 예제 — 창 2
+ros2 run demo_nodes_py listener
+
+#@ S9 가상환경 — 다른 Python 패키지를 시험할 때만
+python3 -m venv --system-site-packages ~/venv_test
+source ~/venv_test/bin/activate
+pip --version
+deactivate
